@@ -1,28 +1,13 @@
-# Luminar Logistics & Consulting Website
+# Luminar Logistics & Consulting Website (Vercel-ready)
 
-A modern, luxury-themed consulting website built with Next.js, TailwindCSS, and Framer Motion.
+This is a Vercel-optimized Next.js 14 project built for Luminar Logistics & Consulting.
+Place this repository on GitHub and connect to Vercel for 1-click deployment.
 
-## Features
-- Sticky Transparent Header
-- Responsive Hero & Services Sections
-- Realistic Pricing Catalog
-- Floating AI Chat Assistant
-- Luxury Gradient Footer
-- Smooth Scroll Animations
-- SEO Metadata
-- Favicon Integration
+## Quick start (local)
+1. npm install
+2. npm run dev
+3. Open http://localhost:3000
 
-## Setup
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Run development server:
-   ```bash
-   npm run dev
-   ```
-
-## Contact
-**Luminar Logistics & Consulting**  
-📩 luminarlogconsult@gmail.com  
-© 2025 Luminar Logistics & Consulting. All rights reserved.
+## Deployment
+- Connect this repo to Vercel (Import Project -> select this repo).
+- Vercel will detect Next.js and deploy automatically.
