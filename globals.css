@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply font-[Poppins] text-white bg-gradient-to-br from-blue-950 via-emerald-900 to-indigo-900 min-h-screen; }
+
+.btn-gold { @apply bg-amber-500 hover:bg-amber-400 text-black font-semibold px-6 py-3 rounded-xl shadow-lg transition-all duration-300; }
+.btn-outline { @apply border border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-black px-6 py-3 rounded-xl transition-all duration-300; }
+a { @apply transition-colors duration-300; }
+a:hover { @apply text-amber-400; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
+::-webkit-scrollbar-thumb { background: rgba(255,191,0,0.6); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,191,0,0.8); }
+
+.fade-in { animation: fadeIn 0.8s ease-in-out both; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-title { @apply text-3xl md:text-4xl font-bold mb-6 text-center text-amber-400; }
+.section-subtitle { @apply text-gray-200 text-lg text-center max-w-2xl mx-auto mb-12; }
+
+.chat-container { @apply bg-white/10 backdrop-blur-lg border border-white/20 rounded-2xl shadow-2xl; }
